@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/N-Elmer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&width=640&lines=%3E+initializing+neural+core...;Predicting+natural+disasters+with+Deep+Learning;Satellite+imagery+%C3%97+Computer+Vision;Data+Science+%E2%80%A2+AI+%E2%80%A2+IoT+%E2%80%A2+Embedded+Systems;Discipline+%2B+Hardwork+%3D+Success" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&width=640&lines=%3E+Initializing+Neural+Core...;Predicting+natural+disasters+with+Deep+Learning;Satellite+imagery+%C3%97+Computer+Vision;Data+Science+%E2%80%A2+AI+%E2%80%A2+IoT+%E2%80%A2+Embedded+Systems;Discipline+%2B+Hardwork+%3D+Success" alt="Typing intro" />
   </a>
 </p>
 
