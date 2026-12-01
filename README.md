@@ -26,7 +26,7 @@ class Elmer(NeuralAgent):
     training_on   = ["Satellite Image Processing", "Deep Learning", "Neural Networks"]
     open_to       = "OMDENA open-source Machine Learning projects"  # 👯 let's collaborate
     ask_me_about  = ["Data Science", "AI", "Machine Learning", "IoT", "Embedded Systems"]
-    languages     = "several 🌍"
+    languages     = "Several 🌍"
 
     def loss(self):
         return "Discipline + Hardwork = Success"
