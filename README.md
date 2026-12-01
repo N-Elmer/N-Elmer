@@ -24,7 +24,7 @@ class Elmer(NeuralAgent):
     role          = "AI / ML Engineer"
     mission       = "Natural Disaster Prediction System"        # 🔭 building now
     training_on   = ["Satellite Image Processing", "Deep Learning", "Neural Networks"]
-    open_to       = "OMDENA open-source Machine Learning projects"  # 👯 let's collaborate
+    open_to       = "Open-source Machine Learning Projects"  # 👯 Let's Collaborate
     ask_me_about  = ["Data Science", "AI", "Machine Learning", "IoT", "Embedded Systems"]
     languages     = "Several 🌍"
 
