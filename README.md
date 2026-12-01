@@ -38,7 +38,7 @@ class Elmer(NeuralAgent):
 
 <div align="center">
 
-### ◈ Neural Core — AI & Deep Learning
+### ◈ Neural Core | AI & Deep Learning
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,sklearn,anaconda&theme=dark" alt="AI stack" />
 <br/><br/>
